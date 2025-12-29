@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dark Revival Style</title>
+    <!-- Подключаем шрифты: Rye (для заголовков) и Special Elite (печатная машинка) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Эффект зерна и виньетки поверх всего сайта -->
+    <div class="overlay-grain"></div>
+    <div class="overlay-vignette"></div>
+
+    <!-- Кастомный курсор -->
+    <div class="cursor" id="cursor"></div>
+
+    <header>
+        <nav>
+            <div class="logo">JOEY DREW <span class="gold-text">STUDIOS</span></div>
+            <ul class="menu">
+                <li><a href="#">ГЛАВНАЯ</a></li>
+                <li><a href="#">ГАЛЕРЕЯ</a></li>
+                <li><a href="#">АРХИВЫ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>БЕРЕГИСЬ <br><span class="ink-drip">ЧЕРНИЛЬНОГО ДЕМОНА</span></h1>
+            <p class="typewriter-text">"Мечты становятся реальностью... но кошмары тоже."</p>
+            <button class="btn-primary">НАЧАТЬ ИГРУ</button>
+        </section>
+
+        <section class="content-grid">
+            <!-- Карточка 1: Стиль "Старая записка" -->
+            <div class="card paper-texture">
+                <div class="card-icon">👁️</div>
+                <h3>СЕКРЕТЫ</h3>
+                <p>Найди скрытые послания на стенах. Чернила скрывают больше, чем показывают.</p>
+            </div>
+
+            <!-- Карточка 2: Стиль "Чернильная машина" -->
+            <div class="card ink-texture">
+                <div class="card-icon">⚙️</div>
+                <h3>МЕХАНИЗМЫ</h3>
+                <p>Почини трубы, чтобы восстановить давление. Остерегайся протечек.</p>
+            </div>
+
+            <!-- Карточка 3: Стиль "Арт-деко" -->
+            <div class="card deco-texture">
+                <div class="card-icon">📽️</div>
+                <h3>АРХИВ</h3>
+                <p>История студии, рассказанная голосами тех, кто здесь погиб.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-line"></div>
+        <p>© 1930-2025 Ink Flow Productions. Не пачкайтесь.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
